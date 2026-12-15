@@ -4,6 +4,7 @@ __pycache__/
 .ruff_cache/
 *.py[cod]
 *.db
+*.egg-info/
 .env
 coverage.xml
 .coverage
