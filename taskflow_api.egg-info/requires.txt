@@ -1,0 +1,15 @@
+fastapi>=0.115
+uvicorn[standard]>=0.34
+sqlalchemy[asyncio]>=2.0
+aiosqlite>=0.20
+pydantic-settings>=2.7
+email-validator>=2.2
+python-jose[cryptography]>=3.3
+passlib[bcrypt]>=1.7
+python-multipart>=0.0.20
+
+[dev]
+httpx>=0.28
+pytest>=8.3
+pytest-asyncio>=0.24
+ruff>=0.9
